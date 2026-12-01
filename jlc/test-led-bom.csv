@@ -1,0 +1,5 @@
+"Quantity","Comment","Designator","Footprint","LCSC Part #"
+"1","LED","D1","LED_SMD:LED_0603_1608Metric","C2286"
+"1","USB_C","J1","JLC-MCP:TYPE-C-SMD_TYPE-C-6P_1","C456012"
+"1","1k","R1","Resistor_SMD:R_0603_1608Metric","C21190"
+"2","5.1k","R2,R3","Resistor_SMD:R_0603_1608Metric","C23186"

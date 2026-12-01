@@ -1,0 +1,717 @@
+(footprint "TYPE-C-SMD_TYPE-C-6P_1"
+	(version 20241209)
+	(generator "ai-eda-jlc-mcp")
+	(layer "F.Cu")
+	(descr "1 3,000 Cycles 3A 5V 6.8mm 6P Black Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS")
+	(tags "component")
+	(property "Reference" "REF**"
+		(at 0 -4.6 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TYPE-C_6P"
+		(at 0 6.38 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "1 3,000 Cycles 3A 5V 6.8mm 6P Black Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C456012"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "SHOU HAN(首韩)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Operating Temperature" "-30℃~+85℃"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Current Rating-Power" "3A"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Voltage Rating" "5V"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Gender" "Female"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mounting Type" "Surface Mount, Right Angle"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Detection color" "Black"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Number of Ports" "1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Length" "6.8mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Connector Type" "Type-C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Number of Contacts" "6P"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Connect-Disconnect Life" "3,000 Cycles"
+		(at 0 0 0)
+		(layer "F.Fab")
+		hide
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "B12" smd rect
+		(at -2.6999 -2.15)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "B9" smd rect
+		(at -1.5 -2.15)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "A5" smd rect
+		(at -0.5 -2.15)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "B5" smd rect
+		(at 0.5 -2.15)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "A9" smd rect
+		(at 1.5 -2.15)
+		(size 0.7 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "A12" smd rect
+		(at 2.6999 -2.15)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at 4.32 1.9)
+		(size 1.1 1.9)
+		(drill oval 0.6 1.3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at -4.32 1.9)
+		(size 1.1 1.9)
+		(drill oval 0.6 1.3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at 4.32 -1.9)
+		(size 1.1 1.9)
+		(drill oval 0.6 1.3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at -4.32 -1.9)
+		(size 1.1 1.9)
+		(drill oval 0.6 1.3)
+		(layers "*.Cu" "*.Mask")
+	)
+	(fp_line
+		(start 3.3291 -2.3)
+		(end 3.5408 -2.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -3.5408 -2.3)
+		(end -3.3291 -2.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.5 -0.7)
+		(end -4.5 -0.7421)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.5 -0.7)
+		(end -4.5 0.7423)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.5 0.7)
+		(end 4.5 -0.7501)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.5008 3.1012)
+		(end -4.5008 3.0784)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.5008 3.0784)
+		(end -4.5008 4.5008)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -4.5008 4.5008)
+		(end 4.501 4.5008)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.501 4.5008)
+		(end 4.501 3.1012)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.4 -0.9)
+		(end -0.4 -1.1)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1 -0.5)
+		(end 1 -0.9)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1 -0.9)
+		(end 0.4 -0.9)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.4 -0.9)
+		(end 0.4 -1.1)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1 -0.5)
+		(end -1 -0.9)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1 -0.9)
+		(end -0.4 -0.9)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.01 -0.5)
+		(end 1.01 -0.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.8177 3.3332)
+		(end -2.3198 0.8313)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.3198 0.8313)
+		(end -1.0194 0.8313)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.0194 0.8313)
+		(end -0.519 3.3332)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -0.519 3.3332)
+		(end -1.0143 3.3332)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.0143 3.3332)
+		(end -1.4131 1.2327)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.4131 1.2327)
+		(end -1.9414 1.2327)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.9414 1.2327)
+		(end -2.3427 3.3332)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.3427 3.3332)
+		(end -2.8177 3.3332)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -2.518 2.0328)
+		(end -2.1192 2.0328)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -1.2186 2.0325)
+		(end -0.8186 2.0325)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.0582 2.0274)
+		(end 2.4582 2.0274)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.7588 2.0277)
+		(end 1.1576 2.0277)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.4591 3.3282)
+		(end 0.9569 0.8263)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.9569 0.8263)
+		(end 2.2574 0.8263)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.2574 0.8263)
+		(end 2.7578 3.3282)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.7578 3.3282)
+		(end 2.2625 3.3282)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 2.2625 3.3282)
+		(end 1.8637 1.2276)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.8637 1.2276)
+		(end 1.3354 1.2276)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.3354 1.2276)
+		(end 0.9341 3.3282)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.9341 3.3282)
+		(end 0.4591 3.3282)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_circle
+		(center -2.9999 -2.5)
+		(end -2.8498 -2.5)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy -3 3.5) (xy -3 0) (xy -2.5 0) (xy -2.5 3.5))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy 3 3.5) (xy 3 0) (xy 2.5 0) (xy 2.5 3.5))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy -2.5 0) (xy 2.5 0) (xy 2.5 0.5) (xy -2.5 0.5))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy -0.5 4) (xy 0.5 4) (xy 0 4.5))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy 0 4) (xy -0.1 4) (xy -0.1 2) (xy 0.1 2) (xy 0.1 4))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts (xy -3.0999 -2.525) (xy -2.2998 -2.525) (xy -2.2998 -1.525) (xy -3.0999 -1.525))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_poly
+		(pts (xy -1.85 -2.525) (xy -1.1499 -2.525) (xy -1.1499 -1.525) (xy -1.85 -1.525))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_poly
+		(pts (xy -0.8499 -2.525) (xy -0.15 -2.525) (xy -0.15 -1.525) (xy -0.8499 -1.525))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_poly
+		(pts (xy 0.15 -2.525) (xy 0.8501 -2.525) (xy 0.8501 -1.525) (xy 0.15 -1.525))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_poly
+		(pts (xy 1.1501 -2.525) (xy 1.85 -2.525) (xy 1.85 -1.525) (xy 1.1501 -1.525))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_poly
+		(pts (xy 2.2999 -2.525) (xy 3.1 -2.525) (xy 3.1 -1.525) (xy 2.2999 -1.525))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_poly
+		(pts (xy -4.2788 -2.8485) (xy -4.3062 -2.8499) (xy -4.3336 -2.8499) (xy -4.361 -2.8485) (xy -4.3883 -2.8458) (xy -4.4154 -2.8417) (xy -4.4423 -2.8363) (xy -4.4689 -2.8295) (xy -4.4951 -2.8214) (xy -4.5208 -2.812) (xy -4.5461 -2.8014) (xy -4.5708 -2.7895) (xy -4.5949 -2.7764) (xy -4.6183 -2.7621) (xy -4.641 -2.7466) (xy -4.6628 -2.7301) (xy -4.6838 -2.7124) (xy -4.704 -2.6938) (xy -4.7231 -2.6741) (xy -4.7412 -2.6536) (xy -4.7583 -2.6322) (xy -4.7743 -2.6099) (xy -4.7892 -2.5868) (xy -4.8029 -2.5631) (xy -4.8155 -2.5387) (xy -4.8267 -2.5137) (xy -4.8367 -2.4882) (xy -4.8455 -2.4622) (xy -4.8529 -2.4358) (xy -4.859 -2.409) (xy -4.8638 -2.382) (xy -4.8672 -2.3548) (xy -4.8692 -2.3275) (xy -4.8699 -2.3) (xy -4.8699 -1.5) (xy -4.8692 -1.4726) (xy -4.8672 -1.4453) (xy -4.8638 -1.4181) (xy -4.859 -1.3911) (xy -4.8529 -1.3643) (xy -4.8455 -1.3379) (xy -4.8367 -1.3119) (xy -4.8267 -1.2864) (xy -4.8155 -1.2614) (xy -4.8029 -1.237) (xy -4.7892 -1.2133) (xy -4.7743 -1.1902) (xy -4.7583 -1.1679) (xy -4.7412 -1.1465) (xy -4.7231 -1.126) (xy -4.704 -1.1063) (xy -4.6838 -1.0877) (xy -4.6628 -1.07) (xy -4.641 -1.0535) (xy -4.6183 -1.038) (xy -4.5949 -1.0237) (xy -4.5708 -1.0106) (xy -4.5461 -0.9987) (xy -4.5208 -0.9881) (xy -4.4951 -0.9787) (xy -4.4689 -0.9706) (xy -4.4423 -0.9638) (xy -4.4154 -0.9584) (xy -4.3883 -0.9543) (xy -4.361 -0.9516) (xy -4.3336 -0.9502) (xy -4.3062 -0.9502) (xy -4.2788 -0.9516) (xy -4.2515 -0.9543) (xy -4.2244 -0.9584) (xy -4.1975 -0.9638) (xy -4.1709 -0.9706) (xy -4.1447 -0.9787) (xy -4.119 -0.9881) (xy -4.0937 -0.9987) (xy -4.069 -1.0106) (xy -4.0449 -1.0237) (xy -4.0215 -1.038) (xy -3.9988 -1.0535) (xy -3.977 -1.07) (xy -3.956 -1.0877) (xy -3.9359 -1.1063) (xy -3.9167 -1.126) (xy -3.8986 -1.1465) (xy -3.8815 -1.1679) (xy -3.8655 -1.1902) (xy -3.8506 -1.2133) (xy -3.8369 -1.237) (xy -3.8244 -1.2614) (xy -3.8131 -1.2864) (xy -3.8031 -1.3119) (xy -3.7943 -1.3379) (xy -3.7869 -1.3643) (xy -3.7808 -1.3911) (xy -3.776 -1.4181) (xy -3.7726 -1.4453) (xy -3.7706 -1.4726) (xy -3.7699 -1.5) (xy -3.7699 -2.3) (xy -3.7706 -2.3275) (xy -3.7726 -2.3548) (xy -3.776 -2.382) (xy -3.7808 -2.409) (xy -3.7869 -2.4358) (xy -3.7943 -2.4622) (xy -3.8031 -2.4882) (xy -3.8131 -2.5137) (xy -3.8244 -2.5387) (xy -3.8369 -2.5631) (xy -3.8506 -2.5868) (xy -3.8655 -2.6099) (xy -3.8815 -2.6322) (xy -3.8986 -2.6536) (xy -3.9167 -2.6741) (xy -3.9359 -2.6938) (xy -3.956 -2.7124) (xy -3.977 -2.7301) (xy -3.9988 -2.7466) (xy -4.0215 -2.7621) (xy -4.0449 -2.7764) (xy -4.069 -2.7895) (xy -4.0937 -2.8014) (xy -4.119 -2.812) (xy -4.1447 -2.8214) (xy -4.1709 -2.8295) (xy -4.1975 -2.8363) (xy -4.2244 -2.8417) (xy -4.2515 -2.8458))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_poly
+		(pts (xy 4.361 -2.8485) (xy 4.3336 -2.8499) (xy 4.3062 -2.8499) (xy 4.2788 -2.8485) (xy 4.2515 -2.8458) (xy 4.2244 -2.8417) (xy 4.1975 -2.8363) (xy 4.1709 -2.8295) (xy 4.1447 -2.8214) (xy 4.119 -2.812) (xy 4.0937 -2.8014) (xy 4.069 -2.7895) (xy 4.0449 -2.7764) (xy 4.0215 -2.7621) (xy 3.9988 -2.7466) (xy 3.977 -2.7301) (xy 3.956 -2.7124) (xy 3.9359 -2.6938) (xy 3.9167 -2.6741) (xy 3.8986 -2.6536) (xy 3.8815 -2.6322) (xy 3.8655 -2.6099) (xy 3.8506 -2.5868) (xy 3.8369 -2.5631) (xy 3.8244 -2.5387) (xy 3.8131 -2.5137) (xy 3.8031 -2.4882) (xy 3.7943 -2.4622) (xy 3.7869 -2.4358) (xy 3.7808 -2.409) (xy 3.776 -2.382) (xy 3.7726 -2.3548) (xy 3.7706 -2.3275) (xy 3.7699 -2.3) (xy 3.7699 -1.5) (xy 3.7706 -1.4726) (xy 3.7726 -1.4453) (xy 3.776 -1.4181) (xy 3.7808 -1.3911) (xy 3.7869 -1.3643) (xy 3.7943 -1.3379) (xy 3.8031 -1.3119) (xy 3.8131 -1.2864) (xy 3.8244 -1.2614) (xy 3.8369 -1.237) (xy 3.8506 -1.2133) (xy 3.8655 -1.1902) (xy 3.8815 -1.1679) (xy 3.8986 -1.1465) (xy 3.9167 -1.126) (xy 3.9359 -1.1063) (xy 3.956 -1.0877) (xy 3.977 -1.07) (xy 3.9988 -1.0535) (xy 4.0215 -1.038) (xy 4.0449 -1.0237) (xy 4.069 -1.0106) (xy 4.0937 -0.9987) (xy 4.119 -0.9881) (xy 4.1447 -0.9787) (xy 4.1709 -0.9706) (xy 4.1975 -0.9638) (xy 4.2244 -0.9584) (xy 4.2515 -0.9543) (xy 4.2788 -0.9516) (xy 4.3062 -0.9502) (xy 4.3336 -0.9502) (xy 4.361 -0.9516) (xy 4.3883 -0.9543) (xy 4.4154 -0.9584) (xy 4.4423 -0.9638) (xy 4.4689 -0.9706) (xy 4.4951 -0.9787) (xy 4.5208 -0.9881) (xy 4.5461 -0.9987) (xy 4.5708 -1.0106) (xy 4.5949 -1.0237) (xy 4.6183 -1.038) (xy 4.641 -1.0535) (xy 4.6628 -1.07) (xy 4.6838 -1.0877) (xy 4.704 -1.1063) (xy 4.7231 -1.126) (xy 4.7412 -1.1465) (xy 4.7583 -1.1679) (xy 4.7743 -1.1902) (xy 4.7892 -1.2133) (xy 4.8029 -1.237) (xy 4.8155 -1.2614) (xy 4.8267 -1.2864) (xy 4.8367 -1.3119) (xy 4.8455 -1.3379) (xy 4.8529 -1.3643) (xy 4.859 -1.3911) (xy 4.8638 -1.4181) (xy 4.8672 -1.4453) (xy 4.8692 -1.4726) (xy 4.8699 -1.5) (xy 4.8699 -2.3) (xy 4.8692 -2.3275) (xy 4.8672 -2.3548) (xy 4.8638 -2.382) (xy 4.859 -2.409) (xy 4.8529 -2.4358) (xy 4.8455 -2.4622) (xy 4.8367 -2.4882) (xy 4.8267 -2.5137) (xy 4.8155 -2.5387) (xy 4.8029 -2.5631) (xy 4.7892 -2.5868) (xy 4.7743 -2.6099) (xy 4.7583 -2.6322) (xy 4.7412 -2.6536) (xy 4.7231 -2.6741) (xy 4.704 -2.6938) (xy 4.6838 -2.7124) (xy 4.6628 -2.7301) (xy 4.641 -2.7466) (xy 4.6183 -2.7621) (xy 4.5949 -2.7764) (xy 4.5708 -2.7895) (xy 4.5461 -2.8014) (xy 4.5208 -2.812) (xy 4.4951 -2.8214) (xy 4.4689 -2.8295) (xy 4.4423 -2.8363) (xy 4.4154 -2.8417) (xy 4.3883 -2.8458))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_poly
+		(pts (xy -4.2788 0.9516) (xy -4.3062 0.9502) (xy -4.3336 0.9502) (xy -4.361 0.9516) (xy -4.3883 0.9543) (xy -4.4154 0.9584) (xy -4.4423 0.9638) (xy -4.4689 0.9706) (xy -4.4951 0.9787) (xy -4.5208 0.9881) (xy -4.5461 0.9987) (xy -4.5708 1.0106) (xy -4.5949 1.0237) (xy -4.6183 1.038) (xy -4.641 1.0535) (xy -4.6628 1.07) (xy -4.6838 1.0877) (xy -4.704 1.1063) (xy -4.7231 1.126) (xy -4.7412 1.1465) (xy -4.7583 1.1679) (xy -4.7743 1.1902) (xy -4.7892 1.2133) (xy -4.8029 1.237) (xy -4.8155 1.2614) (xy -4.8267 1.2864) (xy -4.8367 1.3119) (xy -4.8455 1.3379) (xy -4.8529 1.3643) (xy -4.859 1.3911) (xy -4.8638 1.4181) (xy -4.8672 1.4453) (xy -4.8692 1.4726) (xy -4.8699 1.5) (xy -4.8699 2.3) (xy -4.8692 2.3275) (xy -4.8672 2.3548) (xy -4.8638 2.382) (xy -4.859 2.409) (xy -4.8529 2.4358) (xy -4.8455 2.4622) (xy -4.8367 2.4882) (xy -4.8267 2.5137) (xy -4.8155 2.5387) (xy -4.8029 2.5631) (xy -4.7892 2.5868) (xy -4.7743 2.6099) (xy -4.7583 2.6322) (xy -4.7412 2.6536) (xy -4.7231 2.6741) (xy -4.704 2.6938) (xy -4.6838 2.7124) (xy -4.6628 2.7301) (xy -4.641 2.7466) (xy -4.6183 2.7621) (xy -4.5949 2.7764) (xy -4.5708 2.7895) (xy -4.5461 2.8014) (xy -4.5208 2.812) (xy -4.4951 2.8214) (xy -4.4689 2.8295) (xy -4.4423 2.8363) (xy -4.4154 2.8417) (xy -4.3883 2.8458) (xy -4.361 2.8485) (xy -4.3336 2.8499) (xy -4.3062 2.8499) (xy -4.2788 2.8485) (xy -4.2515 2.8458) (xy -4.2244 2.8417) (xy -4.1975 2.8363) (xy -4.1709 2.8295) (xy -4.1447 2.8214) (xy -4.119 2.812) (xy -4.0937 2.8014) (xy -4.069 2.7895) (xy -4.0449 2.7764) (xy -4.0215 2.7621) (xy -3.9988 2.7466) (xy -3.977 2.7301) (xy -3.956 2.7124) (xy -3.9359 2.6938) (xy -3.9167 2.6741) (xy -3.8986 2.6536) (xy -3.8815 2.6322) (xy -3.8655 2.6099) (xy -3.8506 2.5868) (xy -3.8369 2.5631) (xy -3.8244 2.5387) (xy -3.8131 2.5137) (xy -3.8031 2.4882) (xy -3.7943 2.4622) (xy -3.7869 2.4358) (xy -3.7808 2.409) (xy -3.776 2.382) (xy -3.7726 2.3548) (xy -3.7706 2.3275) (xy -3.7699 2.3) (xy -3.7699 1.5) (xy -3.7706 1.4726) (xy -3.7726 1.4453) (xy -3.776 1.4181) (xy -3.7808 1.3911) (xy -3.7869 1.3643) (xy -3.7943 1.3379) (xy -3.8031 1.3119) (xy -3.8131 1.2864) (xy -3.8244 1.2614) (xy -3.8369 1.237) (xy -3.8506 1.2133) (xy -3.8655 1.1902) (xy -3.8815 1.1679) (xy -3.8986 1.1465) (xy -3.9167 1.126) (xy -3.9359 1.1063) (xy -3.956 1.0877) (xy -3.977 1.07) (xy -3.9988 1.0535) (xy -4.0215 1.038) (xy -4.0449 1.0237) (xy -4.069 1.0106) (xy -4.0937 0.9987) (xy -4.119 0.9881) (xy -4.1447 0.9787) (xy -4.1709 0.9706) (xy -4.1975 0.9638) (xy -4.2244 0.9584) (xy -4.2515 0.9543))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_poly
+		(pts (xy 4.361 0.9516) (xy 4.3336 0.9502) (xy 4.3062 0.9502) (xy 4.2788 0.9516) (xy 4.2515 0.9543) (xy 4.2244 0.9584) (xy 4.1975 0.9638) (xy 4.1709 0.9706) (xy 4.1447 0.9787) (xy 4.119 0.9881) (xy 4.0937 0.9987) (xy 4.069 1.0106) (xy 4.0449 1.0237) (xy 4.0215 1.038) (xy 3.9988 1.0535) (xy 3.977 1.07) (xy 3.956 1.0877) (xy 3.9359 1.1063) (xy 3.9167 1.126) (xy 3.8986 1.1465) (xy 3.8815 1.1679) (xy 3.8655 1.1902) (xy 3.8506 1.2133) (xy 3.8369 1.237) (xy 3.8244 1.2614) (xy 3.8131 1.2864) (xy 3.8031 1.3119) (xy 3.7943 1.3379) (xy 3.7869 1.3643) (xy 3.7808 1.3911) (xy 3.776 1.4181) (xy 3.7726 1.4453) (xy 3.7706 1.4726) (xy 3.7699 1.5) (xy 3.7699 2.3) (xy 3.7706 2.3275) (xy 3.7726 2.3548) (xy 3.776 2.382) (xy 3.7808 2.409) (xy 3.7869 2.4358) (xy 3.7943 2.4622) (xy 3.8031 2.4882) (xy 3.8131 2.5137) (xy 3.8244 2.5387) (xy 3.8369 2.5631) (xy 3.8506 2.5868) (xy 3.8655 2.6099) (xy 3.8815 2.6322) (xy 3.8986 2.6536) (xy 3.9167 2.6741) (xy 3.9359 2.6938) (xy 3.956 2.7124) (xy 3.977 2.7301) (xy 3.9988 2.7466) (xy 4.0215 2.7621) (xy 4.0449 2.7764) (xy 4.069 2.7895) (xy 4.0937 2.8014) (xy 4.119 2.812) (xy 4.1447 2.8214) (xy 4.1709 2.8295) (xy 4.1975 2.8363) (xy 4.2244 2.8417) (xy 4.2515 2.8458) (xy 4.2788 2.8485) (xy 4.3062 2.8499) (xy 4.3336 2.8499) (xy 4.361 2.8485) (xy 4.3883 2.8458) (xy 4.4154 2.8417) (xy 4.4423 2.8363) (xy 4.4689 2.8295) (xy 4.4951 2.8214) (xy 4.5208 2.812) (xy 4.5461 2.8014) (xy 4.5708 2.7895) (xy 4.5949 2.7764) (xy 4.6183 2.7621) (xy 4.641 2.7466) (xy 4.6628 2.7301) (xy 4.6838 2.7124) (xy 4.704 2.6938) (xy 4.7231 2.6741) (xy 4.7412 2.6536) (xy 4.7583 2.6322) (xy 4.7743 2.6099) (xy 4.7892 2.5868) (xy 4.8029 2.5631) (xy 4.8155 2.5387) (xy 4.8267 2.5137) (xy 4.8367 2.4882) (xy 4.8455 2.4622) (xy 4.8529 2.4358) (xy 4.859 2.409) (xy 4.8638 2.382) (xy 4.8672 2.3548) (xy 4.8692 2.3275) (xy 4.8699 2.3) (xy 4.8699 1.5) (xy 4.8692 1.4726) (xy 4.8672 1.4453) (xy 4.8638 1.4181) (xy 4.859 1.3911) (xy 4.8529 1.3643) (xy 4.8455 1.3379) (xy 4.8367 1.3119) (xy 4.8267 1.2864) (xy 4.8155 1.2614) (xy 4.8029 1.237) (xy 4.7892 1.2133) (xy 4.7743 1.1902) (xy 4.7583 1.1679) (xy 4.7412 1.1465) (xy 4.7231 1.126) (xy 4.704 1.1063) (xy 4.6838 1.0877) (xy 4.6628 1.07) (xy 4.641 1.0535) (xy 4.6183 1.038) (xy 4.5949 1.0237) (xy 4.5708 1.0106) (xy 4.5461 0.9987) (xy 4.5208 0.9881) (xy 4.4951 0.9787) (xy 4.4689 0.9706) (xy 4.4423 0.9638) (xy 4.4154 0.9584) (xy 4.3883 0.9543))
+		(stroke (width 0) (type solid))
+		(fill solid)
+		(layer "F.Paste")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_line
+		(start -5.13 -3.11)
+		(end 5.13 -3.11)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 5.13 -3.11)
+		(end 5.13 4.88)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start 5.13 4.88)
+		(end -5.13 4.88)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -5.13 4.88)
+		(end -5.13 -3.11)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/3dmodels/JLC-MCP.3dshapes/TYPE-C_6P.step"
+		(offset
+			(xyz 0 -1.9 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 180)
+		)
+	)
+)

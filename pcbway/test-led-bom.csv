@@ -1,0 +1,5 @@
+Item #,Designator,Qty,Manufacturer,Mfg Part #,Description / Value,Package / Footprint,Type,Distributor Part # (LCSC),Your Instructions / Notes
+1,D1,1,Hubei KENTO Elec,KT-0603R,"LED, red, 0603, 620nm, Vf 1.8-2.4V",0603 (LED_0603_1608Metric),SMD,C2286,"Polarized: cathode (pad 1) on the left, toward the GND side"
+2,J1,1,SHOU HAN,TYPE-C 6P,"USB Type-C receptacle, 6-pin power only, horizontal, 3A",SMD with 4 through-hole shell legs,Hybrid,C456012,Shell legs are plated slots; please confirm with me before substituting (footprint is specific to this part)
+3,R1,1,UNI-ROYAL(Uniroyal Elec),0603WAF1001T5E,"Resistor 1k, 1%, 100mW, 0603",0603 (R_0603_1608Metric),SMD,C21190,Any 1k 1% 0603 equivalent acceptable
+4,"R2,R3",2,UNI-ROYAL(Uniroyal Elec),0603WAF5101T5E,"Resistor 5.1k, 1%, 100mW, 0603",0603 (R_0603_1608Metric),SMD,C23186,USB-C CC pull-downs; any 5.1k 1% 0603 equivalent acceptable
